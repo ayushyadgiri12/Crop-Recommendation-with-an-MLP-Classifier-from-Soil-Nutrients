@@ -1,0 +1,5 @@
+Test accuracy: 0.798030
+Top-three accuracy: 0.995074
+Rows: 1012
+Classes: 22
+Split: 80/20 stratified; random_state=174
